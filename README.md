@@ -8,7 +8,4 @@ estimate when its baseline changed.
 
 `main.py` (Python 3.13 standard library only) reads one JSON line from
 `MAKEFUN_INPUT_DIR` and writes `{"label": ..., "onset_time": ...}` to
-`MAKEFUN_OUTPUT_DIR`. It works in log amplitude: it drops inactive
-floor readings and isolated glitches, applies the insufficient-data
-rules, then scans change points on time-binned medians fitting step,
-rising and spike shapes with a robust L1 cost.
+`MAKEFUN_OUTPUT_DIR`, classifying the trend in log amplitude.
